@@ -103,4 +103,3 @@ classDiagram
 - **Inheritance**: `OpenMeteoService` inherits from `WeatherService`, and `WeatherException` extends `std::runtime_error`.
 - **Encapsulation**: Data classes (`Location`, `CurrentWeather`, `ForecastDay`) encapsulate all fields as `private` with `const` getter methods.
 - **Exception Handling**: Custom `WeatherException` categorizes invalid input, city not found, network errors, and JSON parsing failures.
--
